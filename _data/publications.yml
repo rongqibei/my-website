@@ -3,7 +3,7 @@ main:
   - title: "Conversational AI for Family Caregivers' Well-being Support"
     authors: <strong>Rongqi Bei</strong> et al.
     conference_short: Under Review
-    conference: "<span style='font-size:0.85em'>📑 Quantitative study of feasibility, acceptability, engagement patterns, and well-being outcomes <span style='background-color: #f0f0f0; color: #666; padding: 1px 5px; border-radius: 3px; font-size: 0.95em; font-style: normal; white-space: nowrap;'>Under Review</span></span>
+    conference: "<span style='font-size:0.85em'>📑 Quantitative study of feasibility, acceptability, engagement patterns, and well-being outcomes <span style='background-color: #e8f5e9; color: #2e7d32; padding: 1px 5px; border-radius: 3px; font-size: 0.95em; font-style: normal; white-space: nowrap;'>Accepted by JMIR Formative Research</span></span>
     <br><span style='font-size:0.85em'>📑 Qualitative study of alignment between caregivers' needs and chatbot support <span style='background-color: #f0f0f0; color: #666; padding: 1px 5px; border-radius: 3px; font-size: 0.95em; font-style: normal; white-space: nowrap;'>Under Review</span></span>
     <br><span style='font-size:0.85em'>📑 LLM-assisted chat log analysis of caregivers' intents and chatbot support moves <span style='background-color: #e8f5e9; color: #2e7d32; padding: 1px 5px; border-radius: 3px; font-size: 0.95em; font-style: normal; white-space: nowrap;'>UbiComp '26 Workshop 🥇 Best Paper</span> <a href='./assets/files/conversational-intent-chatbot.pdf' title='Inside Family Caregivers’ Conversations with a Well-being Chatbot in the Wild' target='_blank' rel='noopener noreferrer' class='pub-link-btn' style='font-style:normal;'>📃 PDF</a></span>"
     image: ./assets/img/pubs/llm-chatbot.png
